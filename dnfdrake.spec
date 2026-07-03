@@ -4,7 +4,7 @@
 
 Summary:	A frontend for DNF
 Name:		dnfdrake
-Version:	5.7.5
+Version:	5.7.8
 Release:	1
 License:	GPLv3
 Group:		Graphical desktop/KDE
