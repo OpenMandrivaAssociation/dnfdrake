@@ -4,8 +4,8 @@
 
 Summary:	A frontend for DNF
 Name:		dnfdrake
-Version:	5.7.8
-Release:	3
+Version:	5.8.2
+Release:	1
 License:	GPLv3
 Group:		Graphical desktop/KDE
 URL:		https://mib.pianetalinux.org
